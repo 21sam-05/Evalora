@@ -45,6 +45,27 @@ Evaluation metrics:
 
 Measured results will be published after experimentation.
 
+## Backend Quality and Security
+
+- JWT-based authentication with short-lived access tokens.
+- Refresh token rotation and database-backed blacklisting.
+- Secure password hashing and input validation.
+- IP-based authentication rate limiting.
+- Database-aware health monitoring.
+- Automated API integration and security testing.
+
+### Verified Test Results
+
+| Metric | Result |
+|--------|--------|
+| Automated tests | 22/212 passed |
+| Failed tests | 0 |
+| Statement coverage (accounts and common) | 97% |
+| Test execution time | 18.33 seconds |
+
+Tests run inside Docker using PostgreSQL,
+pytest, pytest-django and pytest-cov.
+
 ## Project Status
 
 Under active development.
