@@ -215,3 +215,37 @@ CACHES = {
         "LOCATION": "evalora-cache",
     }
 }
+
+# ==================================================
+# LLM CONFIGURATION
+# ==================================================
+
+GEMINI_API_KEY = env(
+    "GEMINI_API_KEY",
+    default="",
+)
+
+GEMINI_MODEL = env(
+    "GEMINI_MODEL",
+    default="gemini-2.5-flash",
+)
+
+LLM_TIMEOUT_SECONDS = env.int(
+    "LLM_TIMEOUT_SECONDS",
+    default=30,
+)
+
+LLM_MAX_RETRIES = env.int(
+    "LLM_MAX_RETRIES",
+    default=3,
+)
+
+LLM_TEMPERATURE = env.float(
+    "LLM_TEMPERATURE",
+    default=0.2,
+)
+
+LLM_MAX_OUTPUT_TOKENS = env.int(
+    "LLM_MAX_OUTPUT_TOKENS",
+    default=2048,
+)
