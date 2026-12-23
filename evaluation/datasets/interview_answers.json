@@ -1,0 +1,16 @@
+[
+    {
+        "id": "DBMS_001_A",
+        "topic": "DBMS",
+        "question": "What is database indexing?",
+        "reference_answer": "Database indexing uses auxiliary data structures such as B-trees to improve query performance and reduce full table scans. Indexes require additional storage and introduce write overhead.",
+        "candidate_answer": "Indexing makes database searches faster.",
+        "answer_type": "partial",
+        "human_scores": {
+            "correctness": 4,
+            "depth": 1,
+            "clarity": 2,
+            "practical": 0
+        }
+    }
+]

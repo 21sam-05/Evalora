@@ -1,0 +1,812 @@
+[
+    {
+        "id": "PY_001_1",
+        "topic": "Python",
+        "question": "What is the difference between mutable and immutable objects?",
+        "reference_answer": "Mutable objects can change in place, such as lists and dictionaries. Immutable objects cannot change their value after creation, such as integers and strings. Operations that change immutable values create or return other objects. Mutability matters when sharing references.",
+        "candidate_answer": "Immutable objects can be modified freely.",
+        "answer_type": "incorrect",
+        "proposed_scores": {
+            "correctness": 0,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": {
+            "correctness": 0,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
+    },
+    {
+        "id": "PY_001_2",
+        "topic": "Python",
+        "question": "What is the difference between mutable and immutable objects?",
+        "reference_answer": "Mutable objects can change in place, such as lists and dictionaries. Immutable objects cannot change their value after creation, such as integers and strings. Operations that change immutable values create or return other objects. Mutability matters when sharing references.",
+        "candidate_answer": "Python has mutable and immutable data types.",
+        "answer_type": "weak",
+        "proposed_scores": {
+            "correctness": 1,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": {
+            "correctness": 3,
+            "depth": 2,
+            "clarity": 2,
+            "practical": 1
+        },
+        "reviewed": true
+    },
+    {
+        "id": "PY_001_3",
+        "topic": "Python",
+        "question": "What is the difference between mutable and immutable objects?",
+        "reference_answer": "Mutable objects can change in place, such as lists and dictionaries. Immutable objects cannot change their value after creation, such as integers and strings. Operations that change immutable values create or return other objects. Mutability matters when sharing references.",
+        "candidate_answer": "Lists are mutable and strings are immutable.",
+        "answer_type": "partial",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 1,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "PY_001_4",
+        "topic": "Python",
+        "question": "What is the difference between mutable and immutable objects?",
+        "reference_answer": "Mutable objects can change in place, such as lists and dictionaries. Immutable objects cannot change their value after creation, such as integers and strings. Operations that change immutable values create or return other objects. Mutability matters when sharing references.",
+        "candidate_answer": "Mutable objects can change in place; immutable objects cannot. Lists and strings are examples.",
+        "answer_type": "good",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 2,
+            "clarity": 2,
+            "practical": 1
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "PY_001_5",
+        "topic": "Python",
+        "question": "What is the difference between mutable and immutable objects?",
+        "reference_answer": "Mutable objects can change in place, such as lists and dictionaries. Immutable objects cannot change their value after creation, such as integers and strings. Operations that change immutable values create or return other objects. Mutability matters when sharing references.",
+        "candidate_answer": "Lists can change in place, while strings cannot. Mutating a shared list affects other references to it.",
+        "answer_type": "excellent",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "PY_002_1",
+        "topic": "Python",
+        "question": "What is a generator in Python?",
+        "reference_answer": "A generator is an iterator that produces values lazily. A generator function uses yield to suspend execution and preserve its state. Generators are useful for processing large datasets without storing all results in memory.",
+        "candidate_answer": "A generator compiles Python into Java.",
+        "answer_type": "incorrect",
+        "proposed_scores": {
+            "correctness": 0,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "PY_002_2",
+        "topic": "Python",
+        "question": "What is a generator in Python?",
+        "reference_answer": "A generator is an iterator that produces values lazily. A generator function uses yield to suspend execution and preserve its state. Generators are useful for processing large datasets without storing all results in memory.",
+        "candidate_answer": "A generator produces values.",
+        "answer_type": "weak",
+        "proposed_scores": {
+            "correctness": 2,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "PY_002_3",
+        "topic": "Python",
+        "question": "What is a generator in Python?",
+        "reference_answer": "A generator is an iterator that produces values lazily. A generator function uses yield to suspend execution and preserve its state. Generators are useful for processing large datasets without storing all results in memory.",
+        "candidate_answer": "Generators use yield to return values lazily.",
+        "answer_type": "partial",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 1,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "PY_002_4",
+        "topic": "Python",
+        "question": "What is a generator in Python?",
+        "reference_answer": "A generator is an iterator that produces values lazily. A generator function uses yield to suspend execution and preserve its state. Generators are useful for processing large datasets without storing all results in memory.",
+        "candidate_answer": "A generator produces values on demand using yield, reducing memory usage.",
+        "answer_type": "good",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 2,
+            "clarity": 2,
+            "practical": 1
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "PY_002_5",
+        "topic": "Python",
+        "question": "What is a generator in Python?",
+        "reference_answer": "A generator is an iterator that produces values lazily. A generator function uses yield to suspend execution and preserve its state. Generators are useful for processing large datasets without storing all results in memory.",
+        "candidate_answer": "Generators are lazy iterators. Yield suspends execution and preserves state, allowing large files to be processed incrementally.",
+        "answer_type": "excellent",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "DBMS_001_1",
+        "topic": "DBMS",
+        "question": "What is database indexing?",
+        "reference_answer": "Indexes use auxiliary data structures such as B-trees to improve query performance and reduce full table scans. They require additional storage and introduce write overhead.",
+        "candidate_answer": "Indexing encrypts database records to improve security.",
+        "answer_type": "incorrect",
+        "proposed_scores": {
+            "correctness": 0,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "DBMS_001_2",
+        "topic": "DBMS",
+        "question": "What is database indexing?",
+        "reference_answer": "Indexes use auxiliary data structures such as B-trees to improve query performance and reduce full table scans. They require additional storage and introduce write overhead.",
+        "candidate_answer": "Indexing organizes information in a database.",
+        "answer_type": "weak",
+        "proposed_scores": {
+            "correctness": 1,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "DBMS_001_3",
+        "topic": "DBMS",
+        "question": "What is database indexing?",
+        "reference_answer": "Indexes use auxiliary data structures such as B-trees to improve query performance and reduce full table scans. They require additional storage and introduce write overhead.",
+        "candidate_answer": "Indexing makes database searches faster.",
+        "answer_type": "partial",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 1,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "DBMS_001_4",
+        "topic": "DBMS",
+        "question": "What is database indexing?",
+        "reference_answer": "Indexes use auxiliary data structures such as B-trees to improve query performance and reduce full table scans. They require additional storage and introduce write overhead.",
+        "candidate_answer": "Indexes help avoid full table scans using structures such as B-trees.",
+        "answer_type": "good",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 2,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "DBMS_001_5",
+        "topic": "DBMS",
+        "question": "What is database indexing?",
+        "reference_answer": "Indexes use auxiliary data structures such as B-trees to improve query performance and reduce full table scans. They require additional storage and introduce write overhead.",
+        "candidate_answer": "Indexes use structures such as B-trees to accelerate queries and reduce full scans, trading storage and write performance for faster reads.",
+        "answer_type": "excellent",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "DBMS_002_1",
+        "topic": "DBMS",
+        "question": "What are ACID properties?",
+        "reference_answer": "Atomicity ensures all-or-nothing transactions. Consistency preserves database invariants. Isolation controls interference between concurrent transactions. Durability preserves committed changes after failures.",
+        "candidate_answer": "ACID is a database encryption algorithm.",
+        "answer_type": "incorrect",
+        "proposed_scores": {
+            "correctness": 0,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "DBMS_002_2",
+        "topic": "DBMS",
+        "question": "What are ACID properties?",
+        "reference_answer": "Atomicity ensures all-or-nothing transactions. Consistency preserves database invariants. Isolation controls interference between concurrent transactions. Durability preserves committed changes after failures.",
+        "candidate_answer": "ACID helps databases handle transactions.",
+        "answer_type": "weak",
+        "proposed_scores": {
+            "correctness": 2,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "DBMS_002_3",
+        "topic": "DBMS",
+        "question": "What are ACID properties?",
+        "reference_answer": "Atomicity ensures all-or-nothing transactions. Consistency preserves database invariants. Isolation controls interference between concurrent transactions. Durability preserves committed changes after failures.",
+        "candidate_answer": "Atomicity means a transaction either succeeds completely or fails completely.",
+        "answer_type": "partial",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 1,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "DBMS_002_4",
+        "topic": "DBMS",
+        "question": "What are ACID properties?",
+        "reference_answer": "Atomicity ensures all-or-nothing transactions. Consistency preserves database invariants. Isolation controls interference between concurrent transactions. Durability preserves committed changes after failures.",
+        "candidate_answer": "ACID stands for atomicity, consistency, isolation and durability. It ensures reliable transactions.",
+        "answer_type": "good",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 1,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "DBMS_002_5",
+        "topic": "DBMS",
+        "question": "What are ACID properties?",
+        "reference_answer": "Atomicity ensures all-or-nothing transactions. Consistency preserves database invariants. Isolation controls interference between concurrent transactions. Durability preserves committed changes after failures.",
+        "candidate_answer": "Atomicity is all-or-nothing, consistency preserves invariants, isolation controls concurrent interference, and durability preserves commits. These protect operations such as bank transfers.",
+        "answer_type": "excellent",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "BE_001_1",
+        "topic": "Backend",
+        "question": "How does JWT authentication work?",
+        "reference_answer": "After authentication, a server issues a signed token containing claims. The client sends it with requests, typically in the Authorization header. The server verifies its signature and relevant claims such as expiration. Signed JWT payloads are not inherently encrypted.",
+        "candidate_answer": "JWT stores the user's password in an encrypted database.",
+        "answer_type": "incorrect",
+        "proposed_scores": {
+            "correctness": 0,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "BE_001_2",
+        "topic": "Backend",
+        "question": "How does JWT authentication work?",
+        "reference_answer": "After authentication, a server issues a signed token containing claims. The client sends it with requests, typically in the Authorization header. The server verifies its signature and relevant claims such as expiration. Signed JWT payloads are not inherently encrypted.",
+        "candidate_answer": "JWT is a token used for login.",
+        "answer_type": "weak",
+        "proposed_scores": {
+            "correctness": 2,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "BE_001_3",
+        "topic": "Backend",
+        "question": "How does JWT authentication work?",
+        "reference_answer": "After authentication, a server issues a signed token containing claims. The client sends it with requests, typically in the Authorization header. The server verifies its signature and relevant claims such as expiration. Signed JWT payloads are not inherently encrypted.",
+        "candidate_answer": "The server issues a token after login and the client sends it with requests.",
+        "answer_type": "partial",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 1,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "BE_001_4",
+        "topic": "Backend",
+        "question": "How does JWT authentication work?",
+        "reference_answer": "After authentication, a server issues a signed token containing claims. The client sends it with requests, typically in the Authorization header. The server verifies its signature and relevant claims such as expiration. Signed JWT payloads are not inherently encrypted.",
+        "candidate_answer": "JWT contains signed claims. The client sends a bearer token and the server verifies its signature and expiration.",
+        "answer_type": "good",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "BE_001_5",
+        "topic": "Backend",
+        "question": "How does JWT authentication work?",
+        "reference_answer": "After authentication, a server issues a signed token containing claims. The client sends it with requests, typically in the Authorization header. The server verifies its signature and relevant claims such as expiration. Signed JWT payloads are not inherently encrypted.",
+        "candidate_answer": "After login, the server issues a signed JWT. The client sends it as a bearer token. The server verifies signature and claims, including expiration. Sensitive data should not be placed in an unencrypted payload.",
+        "answer_type": "excellent",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "BE_002_1",
+        "topic": "Backend",
+        "question": "What is API idempotency?",
+        "reference_answer": "An idempotent operation has the same intended effect on server state whether performed once or multiple times. Idempotency does not require identical responses. Idempotency keys can prevent duplicate side effects when retrying operations such as payments.",
+        "candidate_answer": "Idempotency means an API always returns HTTP 200.",
+        "answer_type": "incorrect",
+        "proposed_scores": {
+            "correctness": 0,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "BE_002_2",
+        "topic": "Backend",
+        "question": "What is API idempotency?",
+        "reference_answer": "An idempotent operation has the same intended effect on server state whether performed once or multiple times. Idempotency does not require identical responses. Idempotency keys can prevent duplicate side effects when retrying operations such as payments.",
+        "candidate_answer": "Idempotency is related to repeated requests.",
+        "answer_type": "weak",
+        "proposed_scores": {
+            "correctness": 2,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "BE_002_3",
+        "topic": "Backend",
+        "question": "What is API idempotency?",
+        "reference_answer": "An idempotent operation has the same intended effect on server state whether performed once or multiple times. Idempotency does not require identical responses. Idempotency keys can prevent duplicate side effects when retrying operations such as payments.",
+        "candidate_answer": "Repeating an idempotent request has the same intended effect.",
+        "answer_type": "partial",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 2,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "BE_002_4",
+        "topic": "Backend",
+        "question": "What is API idempotency?",
+        "reference_answer": "An idempotent operation has the same intended effect on server state whether performed once or multiple times. Idempotency does not require identical responses. Idempotency keys can prevent duplicate side effects when retrying operations such as payments.",
+        "candidate_answer": "An idempotent operation has the same intended server-state effect after repeated requests, even if responses differ.",
+        "answer_type": "good",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "BE_002_5",
+        "topic": "Backend",
+        "question": "What is API idempotency?",
+        "reference_answer": "An idempotent operation has the same intended effect on server state whether performed once or multiple times. Idempotency does not require identical responses. Idempotency keys can prevent duplicate side effects when retrying operations such as payments.",
+        "candidate_answer": "Repeated idempotent requests have the same intended server-state effect. Responses may differ. Payment APIs can use idempotency keys to avoid duplicate charges during retries.",
+        "answer_type": "excellent",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "ML_001_1",
+        "topic": "Machine Learning",
+        "question": "What is overfitting?",
+        "reference_answer": "Overfitting occurs when a model learns training-specific patterns or noise that do not generalize to unseen data. It can produce strong training performance but weak validation performance. Regularization, cross-validation and early stopping can help.",
+        "candidate_answer": "Overfitting means a model performs perfectly on unseen data.",
+        "answer_type": "incorrect",
+        "proposed_scores": {
+            "correctness": 0,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "ML_001_2",
+        "topic": "Machine Learning",
+        "question": "What is overfitting?",
+        "reference_answer": "Overfitting occurs when a model learns training-specific patterns or noise that do not generalize to unseen data. It can produce strong training performance but weak validation performance. Regularization, cross-validation and early stopping can help.",
+        "candidate_answer": "Overfitting is a problem during model training.",
+        "answer_type": "weak",
+        "proposed_scores": {
+            "correctness": 1,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "ML_001_3",
+        "topic": "Machine Learning",
+        "question": "What is overfitting?",
+        "reference_answer": "Overfitting occurs when a model learns training-specific patterns or noise that do not generalize to unseen data. It can produce strong training performance but weak validation performance. Regularization, cross-validation and early stopping can help.",
+        "candidate_answer": "An overfit model performs well on training data but poorly on unseen data.",
+        "answer_type": "partial",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 2,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "ML_001_4",
+        "topic": "Machine Learning",
+        "question": "What is overfitting?",
+        "reference_answer": "Overfitting occurs when a model learns training-specific patterns or noise that do not generalize to unseen data. It can produce strong training performance but weak validation performance. Regularization, cross-validation and early stopping can help.",
+        "candidate_answer": "Overfitting happens when a model learns training noise instead of generalizable patterns. Regularization can help.",
+        "answer_type": "good",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "ML_001_5",
+        "topic": "Machine Learning",
+        "question": "What is overfitting?",
+        "reference_answer": "Overfitting occurs when a model learns training-specific patterns or noise that do not generalize to unseen data. It can produce strong training performance but weak validation performance. Regularization, cross-validation and early stopping can help.",
+        "candidate_answer": "Overfitting occurs when a model learns training-specific noise and fails to generalize. A train-validation performance gap can reveal it. Regularization and early stopping can reduce it.",
+        "answer_type": "excellent",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "ML_002_1",
+        "topic": "Machine Learning",
+        "question": "What is the difference between precision and recall?",
+        "reference_answer": "Precision is TP/(TP+FP), the fraction of predicted positives that are correct. Recall is TP/(TP+FN), the fraction of actual positives that are detected. Their importance depends on the costs of false positives and false negatives.",
+        "candidate_answer": "Precision and recall are always identical to accuracy.",
+        "answer_type": "incorrect",
+        "proposed_scores": {
+            "correctness": 0,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "ML_002_2",
+        "topic": "Machine Learning",
+        "question": "What is the difference between precision and recall?",
+        "reference_answer": "Precision is TP/(TP+FP), the fraction of predicted positives that are correct. Recall is TP/(TP+FN), the fraction of actual positives that are detected. Their importance depends on the costs of false positives and false negatives.",
+        "candidate_answer": "Precision and recall measure classification performance.",
+        "answer_type": "weak",
+        "proposed_scores": {
+            "correctness": 2,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "ML_002_3",
+        "topic": "Machine Learning",
+        "question": "What is the difference between precision and recall?",
+        "reference_answer": "Precision is TP/(TP+FP), the fraction of predicted positives that are correct. Recall is TP/(TP+FN), the fraction of actual positives that are detected. Their importance depends on the costs of false positives and false negatives.",
+        "candidate_answer": "Precision measures how many predicted positives are correct.",
+        "answer_type": "partial",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 1,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "ML_002_4",
+        "topic": "Machine Learning",
+        "question": "What is the difference between precision and recall?",
+        "reference_answer": "Precision is TP/(TP+FP), the fraction of predicted positives that are correct. Recall is TP/(TP+FN), the fraction of actual positives that are detected. Their importance depends on the costs of false positives and false negatives.",
+        "candidate_answer": "Precision is TP divided by TP plus FP. Recall is TP divided by TP plus FN.",
+        "answer_type": "good",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 2,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "ML_002_5",
+        "topic": "Machine Learning",
+        "question": "What is the difference between precision and recall?",
+        "reference_answer": "Precision is TP/(TP+FP), the fraction of predicted positives that are correct. Recall is TP/(TP+FN), the fraction of actual positives that are detected. Their importance depends on the costs of false positives and false negatives.",
+        "candidate_answer": "Precision measures correctness among predicted positives, TP/(TP+FP). Recall measures coverage of actual positives, TP/(TP+FN). High recall matters when missing a disease is costly.",
+        "answer_type": "excellent",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "AI_001_1",
+        "topic": "Generative AI",
+        "question": "What is retrieval-augmented generation?",
+        "reference_answer": "RAG retrieves relevant external information and supplies it as context to a generative model at inference time. It can improve grounding without updating model weights. Its effectiveness depends on retrieval quality and the reliability of the retrieved information.",
+        "candidate_answer": "RAG retrains all model weights for every user query.",
+        "answer_type": "incorrect",
+        "proposed_scores": {
+            "correctness": 0,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "AI_001_2",
+        "topic": "Generative AI",
+        "question": "What is retrieval-augmented generation?",
+        "reference_answer": "RAG retrieves relevant external information and supplies it as context to a generative model at inference time. It can improve grounding without updating model weights. Its effectiveness depends on retrieval quality and the reliability of the retrieved information.",
+        "candidate_answer": "RAG helps language models answer questions.",
+        "answer_type": "weak",
+        "proposed_scores": {
+            "correctness": 1,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "AI_001_3",
+        "topic": "Generative AI",
+        "question": "What is retrieval-augmented generation?",
+        "reference_answer": "RAG retrieves relevant external information and supplies it as context to a generative model at inference time. It can improve grounding without updating model weights. Its effectiveness depends on retrieval quality and the reliability of the retrieved information.",
+        "candidate_answer": "RAG retrieves external documents to help an LLM answer.",
+        "answer_type": "partial",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 2,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "AI_001_4",
+        "topic": "Generative AI",
+        "question": "What is retrieval-augmented generation?",
+        "reference_answer": "RAG retrieves relevant external information and supplies it as context to a generative model at inference time. It can improve grounding without updating model weights. Its effectiveness depends on retrieval quality and the reliability of the retrieved information.",
+        "candidate_answer": "RAG retrieves relevant information and adds it to the LLM prompt without retraining the model.",
+        "answer_type": "good",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "AI_001_5",
+        "topic": "Generative AI",
+        "question": "What is retrieval-augmented generation?",
+        "reference_answer": "RAG retrieves relevant external information and supplies it as context to a generative model at inference time. It can improve grounding without updating model weights. Its effectiveness depends on retrieval quality and the reliability of the retrieved information.",
+        "candidate_answer": "RAG retrieves external information at inference time and supplies it as context without changing model weights. It improves grounding, but poor retrieval can still produce incorrect answers.",
+        "answer_type": "excellent",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "AI_002_1",
+        "topic": "Generative AI",
+        "question": "What are embeddings?",
+        "reference_answer": "Embeddings are numerical vector representations of inputs such as text. Learned embeddings can encode semantic relationships. Similarity measures such as cosine similarity support retrieval, clustering and semantic search.",
+        "candidate_answer": "Embeddings encrypt documents so nobody can read them.",
+        "answer_type": "incorrect",
+        "proposed_scores": {
+            "correctness": 0,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "AI_002_2",
+        "topic": "Generative AI",
+        "question": "What are embeddings?",
+        "reference_answer": "Embeddings are numerical vector representations of inputs such as text. Learned embeddings can encode semantic relationships. Similarity measures such as cosine similarity support retrieval, clustering and semantic search.",
+        "candidate_answer": "Embeddings convert information into numbers.",
+        "answer_type": "weak",
+        "proposed_scores": {
+            "correctness": 2,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "AI_002_3",
+        "topic": "Generative AI",
+        "question": "What are embeddings?",
+        "reference_answer": "Embeddings are numerical vector representations of inputs such as text. Learned embeddings can encode semantic relationships. Similarity measures such as cosine similarity support retrieval, clustering and semantic search.",
+        "candidate_answer": "Embeddings represent text as numerical vectors.",
+        "answer_type": "partial",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 1,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "AI_002_4",
+        "topic": "Generative AI",
+        "question": "What are embeddings?",
+        "reference_answer": "Embeddings are numerical vector representations of inputs such as text. Learned embeddings can encode semantic relationships. Similarity measures such as cosine similarity support retrieval, clustering and semantic search.",
+        "candidate_answer": "Embeddings are learned vectors that represent semantic relationships between inputs.",
+        "answer_type": "good",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 2,
+            "clarity": 2,
+            "practical": 0
+        },
+        "human_scores": null,
+        "reviewed": false
+    },
+    {
+        "id": "AI_002_5",
+        "topic": "Generative AI",
+        "question": "What are embeddings?",
+        "reference_answer": "Embeddings are numerical vector representations of inputs such as text. Learned embeddings can encode semantic relationships. Similarity measures such as cosine similarity support retrieval, clustering and semantic search.",
+        "candidate_answer": "Embeddings represent inputs as learned numerical vectors. Semantically related texts can have similar vectors, enabling cosine-similarity search and document retrieval.",
+        "answer_type": "excellent",
+        "proposed_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "human_scores": null,
+        "reviewed": false
+    }
+]

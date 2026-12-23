@@ -37,6 +37,8 @@ services:
 
     volumes:
       - ./backend:/app
+      - ./evaluation:/evaluation
+
 
     depends_on:
       db:

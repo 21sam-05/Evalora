@@ -1,0 +1,7 @@
+sample_id,evaluator,human_score,ai_score,absolute_error,latency_ms,status
+PY_001_1,baseline,2,0,2,3274.36,success
+PY_001_1,rubric,2,1,1,6051.19,success
+PY_001_1,grounded,2,1,1,3153.5,success
+PY_001_2,baseline,8,1,7,7641.76,success
+PY_001_2,rubric,8,2,6,7071.22,success
+PY_001_2,grounded,8,3,5,3104.97,success
