@@ -93,3 +93,32 @@ class LLMResult(BaseModel, Generic[T]):
 
     data: T
     metadata: LLMMetadata
+
+class RubricFeedback(LLMOutputSchema):
+    correctness: int = Field(ge=0, le=4)
+    depth: int = Field(ge=0, le=3)
+    clarity: int = Field(ge=0, le=2)
+    practical: int = Field(ge=0, le=1)
+
+    feedback: str
+    strengths: list[str]
+    improvements: list[str]
+
+    @property
+    def score(self) -> int:
+        return (
+            self.correctness
+            + self.depth
+            + self.clarity
+            + self.practical
+        )
+
+
+class Evidence(LLMOutputSchema):
+    quote: str = Field(min_length=1)
+    explanation: str = Field(min_length=1)
+
+
+class EvidenceFeedback(RubricFeedback):
+    evidence: list[Evidence]
+    missing_concepts: list[str]

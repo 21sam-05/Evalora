@@ -1,0 +1,4 @@
+answer_type,baseline_score,rubric_score,grounded_score,baseline_latency_ms,rubric_latency_ms,grounded_latency_ms
+incorrect,0,2,2,6162.54,3658.86,1743.35
+incomplete,3,3,4,5092.27,1401.91,5230.57
+detailed,10,9,10,995.23,1314.76,6533.16
