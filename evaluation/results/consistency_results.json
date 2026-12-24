@@ -1,0 +1,87 @@
+{
+    "samples": 2,
+    "repeats": 3,
+    "results": [
+        {
+            "sample_id": "PY_002_1",
+            "evaluator": "baseline",
+            "scores": [
+                0,
+                0,
+                0
+            ],
+            "successful_runs": 3,
+            "failed_runs": 0,
+            "standard_deviation": 0.0
+        },
+        {
+            "sample_id": "PY_002_1",
+            "evaluator": "rubric",
+            "scores": [
+                2,
+                1,
+                1
+            ],
+            "successful_runs": 3,
+            "failed_runs": 0,
+            "standard_deviation": 0.4714
+        },
+        {
+            "sample_id": "PY_002_1",
+            "evaluator": "grounded",
+            "scores": [
+                1,
+                1,
+                2
+            ],
+            "successful_runs": 3,
+            "failed_runs": 0,
+            "standard_deviation": 0.4714
+        },
+        {
+            "sample_id": "PY_002_2",
+            "evaluator": "baseline",
+            "scores": [
+                2,
+                2,
+                2
+            ],
+            "successful_runs": 3,
+            "failed_runs": 0,
+            "standard_deviation": 0.0
+        },
+        {
+            "sample_id": "PY_002_2",
+            "evaluator": "rubric",
+            "scores": [
+                3,
+                2
+            ],
+            "successful_runs": 2,
+            "failed_runs": 1,
+            "standard_deviation": null
+        },
+        {
+            "sample_id": "PY_002_2",
+            "evaluator": "grounded",
+            "scores": [],
+            "successful_runs": 0,
+            "failed_runs": 3,
+            "standard_deviation": null
+        }
+    ],
+    "summary": {
+        "baseline": {
+            "complete_samples": 2,
+            "average_standard_deviation": 0.0
+        },
+        "rubric": {
+            "complete_samples": 1,
+            "average_standard_deviation": 0.4714
+        },
+        "grounded": {
+            "complete_samples": 1,
+            "average_standard_deviation": 0.4714
+        }
+    }
+}

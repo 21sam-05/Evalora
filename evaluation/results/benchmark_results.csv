@@ -1,0 +1,7 @@
+sample_id,topic,evaluator,human_score,ai_score,latency_ms,total_tokens,attempts,status,error
+PY_002_1,Python,baseline,2,0,1883.4,206,1,success,
+PY_002_1,Python,rubric,2,1,1842.34,347,1,success,
+PY_002_1,Python,grounded,2,2,1801.99,570,1,success,
+PY_002_2,Python,baseline,4,2,1639.27,199,1,success,
+PY_002_2,Python,rubric,4,2,1247.8,329,1,success,
+PY_002_2,Python,grounded,4,3,1616.39,586,1,success,

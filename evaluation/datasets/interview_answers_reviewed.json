@@ -54,8 +54,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 1,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "PY_001_4",
@@ -70,8 +75,13 @@
             "clarity": 2,
             "practical": 1
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 2,
+            "clarity": 2,
+            "practical": 1
+        },
+        "reviewed": true
     },
     {
         "id": "PY_001_5",
@@ -86,8 +96,13 @@
             "clarity": 2,
             "practical": 1
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "reviewed": true
     },
     {
         "id": "PY_002_1",
@@ -102,8 +117,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 0,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "PY_002_2",
@@ -118,8 +138,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 2,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "PY_002_3",
@@ -134,8 +159,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 1,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "PY_002_4",
@@ -150,8 +180,13 @@
             "clarity": 2,
             "practical": 1
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 2,
+            "clarity": 2,
+            "practical": 1
+        },
+        "reviewed": true
     },
     {
         "id": "PY_002_5",
@@ -166,8 +201,13 @@
             "clarity": 2,
             "practical": 1
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "reviewed": true
     },
     {
         "id": "DBMS_001_1",
@@ -182,8 +222,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 2,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "reviewed": true
     },
     {
         "id": "DBMS_001_2",
@@ -198,8 +243,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 1,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "DBMS_001_3",
@@ -214,8 +264,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 1,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "DBMS_001_4",
@@ -230,8 +285,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 2,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "DBMS_001_5",
@@ -246,8 +306,13 @@
             "clarity": 2,
             "practical": 1
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "reviewed": true
     },
     {
         "id": "DBMS_002_1",
@@ -262,8 +327,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 0,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "DBMS_002_2",
@@ -278,8 +348,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 2,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "reviewed": true
     },
     {
         "id": "DBMS_002_3",
@@ -294,8 +369,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 1,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "DBMS_002_4",
@@ -310,8 +390,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 1,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "DBMS_002_5",
@@ -326,8 +411,13 @@
             "clarity": 2,
             "practical": 1
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "reviewed": true
     },
     {
         "id": "BE_001_1",
@@ -342,8 +432,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 0,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "BE_001_2",
@@ -358,8 +453,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 2,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "BE_001_3",
@@ -374,8 +474,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 1,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "BE_001_4",
@@ -390,8 +495,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "BE_001_5",
@@ -406,8 +516,13 @@
             "clarity": 2,
             "practical": 1
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "reviewed": true
     },
     {
         "id": "BE_002_1",
@@ -422,8 +537,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 0,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "BE_002_2",
@@ -438,8 +558,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 2,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "BE_002_3",
@@ -454,8 +579,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 2,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "BE_002_4",
@@ -470,8 +600,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "BE_002_5",
@@ -486,8 +621,13 @@
             "clarity": 2,
             "practical": 1
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "reviewed": true
     },
     {
         "id": "ML_001_1",
@@ -502,8 +642,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 0,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "ML_001_2",
@@ -518,8 +663,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 1,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "ML_001_3",
@@ -534,8 +684,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 2,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "ML_001_4",
@@ -550,8 +705,13 @@
             "clarity": 2,
             "practical": 1
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "reviewed": true
     },
     {
         "id": "ML_001_5",
@@ -566,8 +726,13 @@
             "clarity": 2,
             "practical": 1
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "reviewed": true
     },
     {
         "id": "ML_002_1",
@@ -582,8 +747,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 0,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "ML_002_2",
@@ -598,8 +768,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 2,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "ML_002_3",
@@ -614,8 +789,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 1,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "ML_002_4",
@@ -630,8 +810,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 2,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "ML_002_5",
@@ -646,8 +831,13 @@
             "clarity": 2,
             "practical": 1
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "reviewed": true
     },
     {
         "id": "AI_001_1",
@@ -662,8 +852,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 0,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "AI_001_2",
@@ -678,8 +873,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 1,
+            "depth": 0,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "AI_001_3",
@@ -774,8 +974,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 1,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "AI_002_4",
@@ -790,8 +995,13 @@
             "clarity": 2,
             "practical": 0
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 2,
+            "clarity": 2,
+            "practical": 0
+        },
+        "reviewed": true
     },
     {
         "id": "AI_002_5",
@@ -806,7 +1016,12 @@
             "clarity": 2,
             "practical": 1
         },
-        "human_scores": null,
-        "reviewed": false
+        "human_scores": {
+            "correctness": 4,
+            "depth": 3,
+            "clarity": 2,
+            "practical": 1
+        },
+        "reviewed": true
     }
 ]

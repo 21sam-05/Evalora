@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 
 
-def load_dataset():
+def load_dataset(split=None):
     path = (
         Path(__file__).resolve().parents[1]
         / "datasets"
@@ -23,6 +23,11 @@ def load_dataset():
         "clarity": 2,
         "practical": 1,
     }
+
+    development_questions = (
+        "DBMS_001_",
+        "PY_001_",
+    )
 
     seen_ids = set()
 
@@ -50,10 +55,27 @@ def load_dataset():
 
         sample["human_total"] = sum(scores.values())
 
+        sample["split"] = (
+            "development"
+            if sample["id"].startswith(development_questions)
+            else "heldout"
+        )
+
+    if split is not None:
+        return [
+            sample for sample in reviewed
+            if sample["split"] == split
+        ]
+
     return reviewed
 
 
 if __name__ == "__main__":
+
     samples = load_dataset()
-    print(f"Valid reviewed samples: {len(samples)}")
-    
+    development = load_dataset("development")
+    heldout = load_dataset("heldout")
+
+    print("Total reviewed:", len(samples))
+    print("Development:", len(development))
+    print("Held-out:", len(heldout))

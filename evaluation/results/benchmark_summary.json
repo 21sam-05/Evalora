@@ -1,0 +1,92 @@
+{
+    "heldout_samples": 2,
+    "common_samples": 2,
+    "individual_metrics": [
+        {
+            "evaluator": "baseline",
+            "expected_samples": 2,
+            "attempted_samples": 2,
+            "successful_samples": 2,
+            "mae": 2,
+            "spearman": 1.0,
+            "latency": {
+                "average_ms": 1761.34,
+                "p95_ms": 1871.19
+            },
+            "failure_rate": 0.0,
+            "average_tokens": 202.5
+        },
+        {
+            "evaluator": "rubric",
+            "expected_samples": 2,
+            "attempted_samples": 2,
+            "successful_samples": 2,
+            "mae": 1.5,
+            "spearman": 1.0,
+            "latency": {
+                "average_ms": 1545.07,
+                "p95_ms": 1812.61
+            },
+            "failure_rate": 0.0,
+            "average_tokens": 338
+        },
+        {
+            "evaluator": "grounded",
+            "expected_samples": 2,
+            "attempted_samples": 2,
+            "successful_samples": 2,
+            "mae": 0.5,
+            "spearman": 1.0,
+            "latency": {
+                "average_ms": 1709.19,
+                "p95_ms": 1792.71
+            },
+            "failure_rate": 0.0,
+            "average_tokens": 578
+        }
+    ],
+    "common_sample_metrics": [
+        {
+            "evaluator": "baseline",
+            "expected_samples": 2,
+            "attempted_samples": 2,
+            "successful_samples": 2,
+            "mae": 2,
+            "spearman": 1.0,
+            "latency": {
+                "average_ms": 1761.34,
+                "p95_ms": 1871.19
+            },
+            "failure_rate": 0.0,
+            "average_tokens": 202.5
+        },
+        {
+            "evaluator": "rubric",
+            "expected_samples": 2,
+            "attempted_samples": 2,
+            "successful_samples": 2,
+            "mae": 1.5,
+            "spearman": 1.0,
+            "latency": {
+                "average_ms": 1545.07,
+                "p95_ms": 1812.61
+            },
+            "failure_rate": 0.0,
+            "average_tokens": 338
+        },
+        {
+            "evaluator": "grounded",
+            "expected_samples": 2,
+            "attempted_samples": 2,
+            "successful_samples": 2,
+            "mae": 0.5,
+            "spearman": 1.0,
+            "latency": {
+                "average_ms": 1709.19,
+                "p95_ms": 1792.71
+            },
+            "failure_rate": 0.0,
+            "average_tokens": 578
+        }
+    ]
+}
