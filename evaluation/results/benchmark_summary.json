@@ -1,92 +1,92 @@
 {
-    "heldout_samples": 2,
-    "common_samples": 2,
+    "heldout_samples": 35,
+    "common_samples": 28,
     "individual_metrics": [
         {
             "evaluator": "baseline",
-            "expected_samples": 2,
-            "attempted_samples": 2,
-            "successful_samples": 2,
-            "mae": 2,
-            "spearman": 1.0,
+            "expected_samples": 35,
+            "attempted_samples": 35,
+            "successful_samples": 31,
+            "mae": 1.7419,
+            "spearman": 0.9411,
             "latency": {
-                "average_ms": 1761.34,
-                "p95_ms": 1871.19
+                "average_ms": 2873.3,
+                "p95_ms": 5734.51
             },
-            "failure_rate": 0.0,
-            "average_tokens": 202.5
+            "failure_rate": 11.43,
+            "average_tokens": 226.74
         },
         {
             "evaluator": "rubric",
-            "expected_samples": 2,
-            "attempted_samples": 2,
-            "successful_samples": 2,
-            "mae": 1.5,
-            "spearman": 1.0,
+            "expected_samples": 35,
+            "attempted_samples": 35,
+            "successful_samples": 33,
+            "mae": 1.6364,
+            "spearman": 0.942,
             "latency": {
-                "average_ms": 1545.07,
-                "p95_ms": 1812.61
+                "average_ms": 3273.54,
+                "p95_ms": 6119.51
             },
-            "failure_rate": 0.0,
-            "average_tokens": 338
+            "failure_rate": 5.71,
+            "average_tokens": 357.76
         },
         {
             "evaluator": "grounded",
-            "expected_samples": 2,
-            "attempted_samples": 2,
-            "successful_samples": 2,
-            "mae": 0.5,
-            "spearman": 1.0,
+            "expected_samples": 35,
+            "attempted_samples": 35,
+            "successful_samples": 33,
+            "mae": 1.5455,
+            "spearman": 0.9206,
             "latency": {
-                "average_ms": 1709.19,
-                "p95_ms": 1792.71
+                "average_ms": 3931.36,
+                "p95_ms": 7023.97
             },
-            "failure_rate": 0.0,
-            "average_tokens": 578
+            "failure_rate": 5.71,
+            "average_tokens": 625.73
         }
     ],
     "common_sample_metrics": [
         {
             "evaluator": "baseline",
-            "expected_samples": 2,
-            "attempted_samples": 2,
-            "successful_samples": 2,
-            "mae": 2,
-            "spearman": 1.0,
+            "expected_samples": 28,
+            "attempted_samples": 28,
+            "successful_samples": 28,
+            "mae": 1.6786,
+            "spearman": 0.9448,
             "latency": {
-                "average_ms": 1761.34,
-                "p95_ms": 1871.19
+                "average_ms": 2609.09,
+                "p95_ms": 5618.44
             },
             "failure_rate": 0.0,
-            "average_tokens": 202.5
+            "average_tokens": 226.14
         },
         {
             "evaluator": "rubric",
-            "expected_samples": 2,
-            "attempted_samples": 2,
-            "successful_samples": 2,
-            "mae": 1.5,
-            "spearman": 1.0,
+            "expected_samples": 28,
+            "attempted_samples": 28,
+            "successful_samples": 28,
+            "mae": 1.7143,
+            "spearman": 0.9465,
             "latency": {
-                "average_ms": 1545.07,
-                "p95_ms": 1812.61
+                "average_ms": 2948.5,
+                "p95_ms": 5757.65
             },
             "failure_rate": 0.0,
-            "average_tokens": 338
+            "average_tokens": 354.14
         },
         {
             "evaluator": "grounded",
-            "expected_samples": 2,
-            "attempted_samples": 2,
-            "successful_samples": 2,
-            "mae": 0.5,
-            "spearman": 1.0,
+            "expected_samples": 28,
+            "attempted_samples": 28,
+            "successful_samples": 28,
+            "mae": 1.5714,
+            "spearman": 0.9019,
             "latency": {
-                "average_ms": 1709.19,
-                "p95_ms": 1792.71
+                "average_ms": 4007.4,
+                "p95_ms": 7036.2
             },
             "failure_rate": 0.0,
-            "average_tokens": 578
+            "average_tokens": 616.64
         }
     ]
 }
