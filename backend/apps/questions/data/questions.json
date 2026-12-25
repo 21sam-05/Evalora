@@ -1,0 +1,108 @@
+
+[
+    {
+        "text": "What is a Python generator?",
+        "reference_answer": "A generator is an iterator that produces values lazily using yield, reducing memory consumption.",
+        "topic": "Python",
+        "difficulty": "easy",
+        "tags": ["python", "generators", "iterators"]
+    },
+    {
+        "text": "Explain the difference between mutable and immutable objects in Python.",
+        "reference_answer": "Mutable objects can be modified after creation, such as lists and dictionaries. Immutable objects cannot, such as strings and tuples.",
+        "topic": "Python",
+        "difficulty": "easy",
+        "tags": ["python", "data-types", "mutability"]
+    },
+    {
+        "text": "How does the Global Interpreter Lock affect multithreading in CPython?",
+        "reference_answer": "In conventional GIL-enabled CPython, the GIL allows only one thread to execute Python bytecode at a time, limiting CPU-bound threading while still allowing concurrency for many I/O-bound operations.",
+        "topic": "Python",
+        "difficulty": "hard",
+        "tags": ["python", "gil", "concurrency"]
+    },
+    {
+        "text": "What is database indexing?",
+        "reference_answer": "Indexes use auxiliary data structures such as B-trees to accelerate queries at the cost of additional storage and write overhead.",
+        "topic": "DBMS",
+        "difficulty": "easy",
+        "tags": ["database", "indexing", "optimization"]
+    },
+    {
+        "text": "Explain ACID properties in database transactions.",
+        "reference_answer": "ACID stands for Atomicity, Consistency, Isolation and Durability. These properties help ensure reliable database transactions.",
+        "topic": "DBMS",
+        "difficulty": "medium",
+        "tags": ["database", "transactions", "acid"]
+    },
+    {
+        "text": "How do database transaction isolation levels prevent concurrency anomalies?",
+        "reference_answer": "Isolation levels control interactions between concurrent transactions and determine which anomalies, such as dirty reads and non-repeatable reads, are prevented.",
+        "topic": "DBMS",
+        "difficulty": "hard",
+        "tags": ["database", "isolation", "concurrency"]
+    },
+    {
+        "text": "How does JWT authentication work?",
+        "reference_answer": "After authentication, a server issues a signed token. Subsequent requests include the token, which the server validates before granting access.",
+        "topic": "Backend",
+        "difficulty": "easy",
+        "tags": ["jwt", "authentication", "security"]
+    },
+    {
+        "text": "What is idempotency in REST APIs?",
+        "reference_answer": "An idempotent operation has the same intended server-side effect when executed multiple times as when executed once.",
+        "topic": "Backend",
+        "difficulty": "medium",
+        "tags": ["rest", "api", "idempotency"]
+    },
+    {
+        "text": "How would you prevent duplicate payment processing in a distributed system?",
+        "reference_answer": "Use idempotency keys, database uniqueness constraints, atomic state transitions and provider-side idempotency to prevent repeated payment effects.",
+        "topic": "Backend",
+        "difficulty": "hard",
+        "tags": ["distributed-systems", "payments", "idempotency"]
+    },
+    {
+        "text": "What is overfitting in machine learning?",
+        "reference_answer": "Overfitting occurs when a model learns training-specific patterns or noise and performs poorly on unseen data.",
+        "topic": "Machine Learning",
+        "difficulty": "easy",
+        "tags": ["ml", "overfitting", "generalization"]
+    },
+    {
+        "text": "Explain precision and recall in classification.",
+        "reference_answer": "Precision measures the proportion of predicted positives that are correct. Recall measures the proportion of actual positives correctly identified.",
+        "topic": "Machine Learning",
+        "difficulty": "medium",
+        "tags": ["ml", "classification", "metrics"]
+    },
+    {
+        "text": "Explain the bias-variance trade-off.",
+        "reference_answer": "Bias represents systematic approximation error, while variance represents sensitivity to training data. Model complexity influences the balance between underfitting and overfitting.",
+        "topic": "Machine Learning",
+        "difficulty": "hard",
+        "tags": ["ml", "bias", "variance"]
+    },
+    {
+        "text": "What is retrieval-augmented generation?",
+        "reference_answer": "RAG retrieves relevant external information and supplies it as context to a language model to improve grounded response generation.",
+        "topic": "Generative AI",
+        "difficulty": "easy",
+        "tags": ["rag", "llm", "retrieval"]
+    },
+    {
+        "text": "What are text embeddings and how are they used in semantic search?",
+        "reference_answer": "Text embeddings are numerical vector representations of text. Semantic search compares these vectors to retrieve conceptually relevant information.",
+        "topic": "Generative AI",
+        "difficulty": "medium",
+        "tags": ["embeddings", "vector-search", "nlp"]
+    },
+    {
+        "text": "How would you evaluate and reduce hallucinations in a RAG system?",
+        "reference_answer": "Evaluate retrieval relevance, answer faithfulness and citation correctness. Improve retrieval, reranking, context selection, grounding instructions and abstention mechanisms.",
+        "topic": "Generative AI",
+        "difficulty": "hard",
+        "tags": ["rag", "hallucination", "evaluation"]
+    }
+]

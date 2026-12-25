@@ -11,6 +11,8 @@ COPY requirements.txt requirements-dev.txt ./
 RUN python -m pip install --upgrade pip \
     && python -m pip install -r requirements-dev.txt
 
+RUN pip install torch --index-url https://download.pytorch.org/whl/cpu
+
 RUN useradd --create-home appuser
 
 COPY --chown=appuser:appuser . .
